@@ -11,7 +11,7 @@
 
 **A curated list of papers, codes, datasets, and benchmarks on Multimodal Affective Computing.**
 
-*From affective perception to multimodal emotional intelligence.*
+*From affective perception to multimodal intelligence.*
 
 [📖 Papers](#-papers) |
 [📊 Datasets](#-datasets--benchmarks) |
@@ -25,18 +25,14 @@
 
 ## 📌 Introduction
 
-This repository aims to provide a comprehensive and continuously updated collection of research papers on **Multimodal Affective Computing**, with a particular focus on recent advances published in leading conferences and journals.
 
-The research topics include but are not limited to:
+The research topics include:
 
 - **Multimodal Sentiment Analysis (MSA)**
-- **Multimodal Emotion Recognition (MER)**
-- **Emotion Recognition in Conversations (ERC)**
-- **Multimodal Emotion Understanding (MEU)**
-- **Multimodal Emotion Reasoning**
-- **Robust Multimodal Affective Computing**
-- **Affective Multimodal Large Language Models**
-- **Emotion-Aware and Empathetic AI**
+- **Multimodal Sentiment Analysis with Missing Modalities**
+- **Multimodal Sentiment Analysis with Noisy Modalities**
+- **Multimodal Humor Detection (MHD)**
+- **Multimodal Sarcasm Detection (MSD)**
 
 If you find this repository helpful, please consider giving it a ⭐!
 
