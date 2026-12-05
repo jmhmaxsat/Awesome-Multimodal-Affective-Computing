@@ -82,57 +82,58 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 #### 2027
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="msa-2026"></a>
 
 #### 2026
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
+| CVPR 2026 | CaReFlow | CaReFlow: Cyclic Adaptive Rectified Flow for Multimodal Fusion | [GitHub](https://github.com/TmacMai/CaReFlow) |
 
 <a id="msa-2025"></a>
 
 #### 2025
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="msa-2024"></a>
 
 #### 2024
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="msa-2023"></a>
 
 #### 2023
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="msa-2022"></a>
 
 #### 2022
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="msa-2021"></a>
 
 #### 2021
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="msa-earlier"></a>
 
 #### 2020 and Earlier
 
-| Year | Venue | Paper | Code |
-| :---: | :---: | :--- | :---: |
+| Year | Venue | Model | Paper | Code |
+| :---: | :---: | :---: | :--- | :---: |
 
 ---
 
@@ -153,57 +154,57 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 #### 2027
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="missing-2026"></a>
 
 #### 2026
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="missing-2025"></a>
 
 #### 2025
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="missing-2024"></a>
 
 #### 2024
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="missing-2023"></a>
 
 #### 2023
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="missing-2022"></a>
 
 #### 2022
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="missing-2021"></a>
 
 #### 2021
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="missing-earlier"></a>
 
 #### 2020 and Earlier
 
-| Year | Venue | Paper | Code |
-| :---: | :---: | :--- | :---: |
+| Year | Venue | Model | Paper | Code |
+| :---: | :---: | :---: | :--- | :---: |
 
 ---
 
@@ -224,57 +225,57 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 #### 2027
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="noisy-2026"></a>
 
 #### 2026
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="noisy-2025"></a>
 
 #### 2025
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="noisy-2024"></a>
 
 #### 2024
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="noisy-2023"></a>
 
 #### 2023
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="noisy-2022"></a>
 
 #### 2022
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="noisy-2021"></a>
 
 #### 2021
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="noisy-earlier"></a>
 
 #### 2020 and Earlier
 
-| Year | Venue | Paper | Code |
-| :---: | :---: | :--- | :---: |
+| Year | Venue | Model | Paper | Code |
+| :---: | :---: | :---: | :--- | :---: |
 
 ---
 
@@ -295,57 +296,57 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 #### 2027
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="mhd-2026"></a>
 
 #### 2026
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="mhd-2025"></a>
 
 #### 2025
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="mhd-2024"></a>
 
 #### 2024
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="mhd-2023"></a>
 
 #### 2023
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="mhd-2022"></a>
 
 #### 2022
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="mhd-2021"></a>
 
 #### 2021
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="mhd-earlier"></a>
 
 #### 2020 and Earlier
 
-| Year | Venue | Paper | Code |
-| :---: | :---: | :--- | :---: |
+| Year | Venue | Model | Paper | Code |
+| :---: | :---: | :---: | :--- | :---: |
 
 ---
 
@@ -366,57 +367,57 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 #### 2027
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="msd-2026"></a>
 
 #### 2026
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="msd-2025"></a>
 
 #### 2025
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="msd-2024"></a>
 
 #### 2024
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="msd-2023"></a>
 
 #### 2023
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="msd-2022"></a>
 
 #### 2022
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="msd-2021"></a>
 
 #### 2021
 
-| Venue | Paper | Code |
-| :---: | :--- | :---: |
+| Venue | Model | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 <a id="msd-earlier"></a>
 
 #### 2020 and Earlier
 
-| Year | Venue | Paper | Code |
-| :---: | :---: | :--- | :---: |
+| Year | Venue | Model | Paper | Code |
+| :---: | :---: | :---: | :--- | :---: |
 
 ## 📊 Datasets & Benchmarks
 
@@ -443,8 +444,8 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 ## 📚 Surveys
 
-| Year | Venue | Paper |
-| :---: | :---: | :--- |
+| Year | Venue | Model | Paper |
+| :---: | :---: | :---: | :--- |
 
 ## 🔗 Related Resources
 
@@ -463,7 +464,7 @@ If you would like to recommend a paper, dataset, or other relevant resource, ple
 Please follow the format below when adding a new paper:
 
 ```markdown
-| VENUE | [Paper Title](PAPER_URL) | [Code](CODE_URL) |
+| VENUE | MODEL | [Paper Title](PAPER_URL) | [Code](CODE_URL) |
 ```
 
 Please use the official publication link whenever possible and avoid duplicate entries.
