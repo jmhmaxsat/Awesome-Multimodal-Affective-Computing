@@ -67,8 +67,6 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 ### Multimodal Sentiment Analysis (MSA)
 
-**Quick Navigation:**
-
 [2027](#msa-2027) |
 [2026](#msa-2026) |
 [2025](#msa-2025) |
@@ -139,7 +137,6 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 ### Multimodal Sentiment Analysis with Missing Modalities
 
-**Quick Navigation:**
 
 [2027](#missing-2027) |
 [2026](#missing-2026) |
@@ -210,8 +207,6 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 ### Multimodal Sentiment Analysis with Noisy Modalities
 
-**Quick Navigation:**
-
 [2027](#noisy-2027) |
 [2026](#noisy-2026) |
 [2025](#noisy-2025) |
@@ -281,7 +276,6 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 ### Multimodal Humor Detection (MHD)
 
-**Quick Navigation:**
 
 [2027](#mhd-2027) |
 [2026](#mhd-2026) |
@@ -351,8 +345,6 @@ Papers are organized by research topic and publication year, with a focus on lea
 ---
 
 ### Multimodal Sarcasm Detection (MSD)
-
-**Quick Navigation:**
 
 [2027](#msd-2027) |
 [2026](#msd-2026) |
