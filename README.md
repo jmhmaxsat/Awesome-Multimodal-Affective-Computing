@@ -25,7 +25,6 @@
 
 ## 📌 Introduction
 
-
 The research topics include:
 
 - **Multimodal Sentiment Analysis (MSA)**
@@ -43,14 +42,11 @@ If you find this repository helpful, please consider giving it a ⭐!
 ## 📑 Table of Contents
 
 - [Papers](#-papers)
-  - [2027](#2027)
-  - [2026](#2026)
-  - [2025](#2025)
-  - [2024](#2024)
-  - [2023](#2023)
-  - [2022](#2022)
-  - [2021](#2021)
-  - [2020 and Earlier](#2020-and-earlier)
+  - [Multimodal Sentiment Analysis](#multimodal-sentiment-analysis-msa)
+  - [Multimodal Sentiment Analysis with Missing Modalities](#multimodal-sentiment-analysis-with-missing-modalities)
+  - [Multimodal Sentiment Analysis with Noisy Modalities](#multimodal-sentiment-analysis-with-noisy-modalities)
+  - [Multimodal Humor Detection](#multimodal-humor-detection-mhd)
+  - [Multimodal Sarcasm Detection](#multimodal-sarcasm-detection-msd)
 - [Datasets & Benchmarks](#-datasets--benchmarks)
 - [Surveys](#-surveys)
 - [Related Resources](#-related-resources)
@@ -59,119 +55,368 @@ If you find this repository helpful, please consider giving it a ⭐!
 
 ## 📖 Papers
 
-Papers are organized by publication year and venue.
-
-**Quick Navigation:**
-
-[2027](#2027) |
-[2026](#2026) |
-[2025](#2025) |
-[2024](#2024) |
-[2023](#2023) |
-[2022](#2022) |
-[2021](#2021) |
-[≤2020](#2020-and-earlier)
+Papers are organized by research topic and publication year, with a focus on leading conferences and journals.
 
 **Abbreviations:**
 
 - MSA: Multimodal Sentiment Analysis
-- MER: Multimodal Emotion Recognition
-- ERC: Emotion Recognition in Conversations
-- MEU: Multimodal Emotion Understanding
-- MLLM: Multimodal Large Language Model
+- MSA-Missing: Multimodal Sentiment Analysis with Missing Modalities
+- MSA-Noisy: Multimodal Sentiment Analysis with Noisy Modalities
+- MHD: Multimodal Humor Detection
+- MSD: Multimodal Sarcasm Detection
 
-### 2027
+### Multimodal Sentiment Analysis (MSA)
 
-#### Conferences
+**Quick Navigation:**
 
-| Venue | Paper | Task | Code |
-| :---: | :--- | :---: | :---: |
-<!-- Add papers here. -->
+[2027](#msa-2027) |
+[2026](#msa-2026) |
+[2025](#msa-2025) |
+[2024](#msa-2024) |
+[2023](#msa-2023) |
+[2022](#msa-2022) |
+[2021](#msa-2021) |
+[≤2020](#msa-earlier)
 
-#### Journals
+<a id="msa-2027"></a>
 
-| Venue | Paper | Task | Code |
-| :---: | :--- | :---: | :---: |
-<!-- Add papers here. -->
+#### 2027
 
-### 2026
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
 
-#### Conferences
+<a id="msa-2026"></a>
 
-| Venue | Paper | Task | Code |
-| :---: | :--- | :---: | :---: |
-<!-- Add papers here. -->
+#### 2026
 
-#### Journals
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
 
-| Venue | Paper | Task | Code |
-| :---: | :--- | :---: | :---: |
-<!-- Add papers here. -->
+<a id="msa-2025"></a>
 
-### 2025
+#### 2025
 
-#### Conferences
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
 
-| Venue | Paper | Task | Code |
-| :---: | :--- | :---: | :---: |
+<a id="msa-2024"></a>
 
-#### Journals
+#### 2024
 
-| Venue | Paper | Task | Code |
-| :---: | :--- | :---: | :---: |
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
 
-### 2024
+<a id="msa-2023"></a>
 
-#### Conferences
+#### 2023
 
-| Venue | Paper | Task | Code |
-| :---: | :--- | :---: | :---: |
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
 
-#### Journals
+<a id="msa-2022"></a>
 
-| Venue | Paper | Task | Code |
-| :---: | :--- | :---: | :---: |
+#### 2022
 
-### 2023
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
 
-#### Conferences
+<a id="msa-2021"></a>
 
-| Venue | Paper | Task | Code |
-| :---: | :--- | :---: | :---: |
+#### 2021
 
-#### Journals
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
 
-| Venue | Paper | Task | Code |
-| :---: | :--- | :---: | :---: |
+<a id="msa-earlier"></a>
 
-### 2022
+#### 2020 and Earlier
 
-#### Conferences
+| Year | Venue | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
-| Venue | Paper | Task | Code |
-| :---: | :--- | :---: | :---: |
+---
 
-#### Journals
+### Multimodal Sentiment Analysis with Missing Modalities
 
-| Venue | Paper | Task | Code |
-| :---: | :--- | :---: | :---: |
+**Quick Navigation:**
 
-### 2021
+[2027](#missing-2027) |
+[2026](#missing-2026) |
+[2025](#missing-2025) |
+[2024](#missing-2024) |
+[2023](#missing-2023) |
+[2022](#missing-2022) |
+[2021](#missing-2021) |
+[≤2020](#missing-earlier)
 
-#### Conferences
+<a id="missing-2027"></a>
 
-| Venue | Paper | Task | Code |
-| :---: | :--- | :---: | :---: |
+#### 2027
 
-#### Journals
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
 
-| Venue | Paper | Task | Code |
-| :---: | :--- | :---: | :---: |
+<a id="missing-2026"></a>
 
-### 2020 and Earlier
+#### 2026
 
-| Year | Venue | Paper | Task | Code |
-| :---: | :---: | :--- | :---: | :---: |
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="missing-2025"></a>
+
+#### 2025
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="missing-2024"></a>
+
+#### 2024
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="missing-2023"></a>
+
+#### 2023
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="missing-2022"></a>
+
+#### 2022
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="missing-2021"></a>
+
+#### 2021
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="missing-earlier"></a>
+
+#### 2020 and Earlier
+
+| Year | Venue | Paper | Code |
+| :---: | :---: | :--- | :---: |
+
+---
+
+### Multimodal Sentiment Analysis with Noisy Modalities
+
+**Quick Navigation:**
+
+[2027](#noisy-2027) |
+[2026](#noisy-2026) |
+[2025](#noisy-2025) |
+[2024](#noisy-2024) |
+[2023](#noisy-2023) |
+[2022](#noisy-2022) |
+[2021](#noisy-2021) |
+[≤2020](#noisy-earlier)
+
+<a id="noisy-2027"></a>
+
+#### 2027
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="noisy-2026"></a>
+
+#### 2026
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="noisy-2025"></a>
+
+#### 2025
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="noisy-2024"></a>
+
+#### 2024
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="noisy-2023"></a>
+
+#### 2023
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="noisy-2022"></a>
+
+#### 2022
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="noisy-2021"></a>
+
+#### 2021
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="noisy-earlier"></a>
+
+#### 2020 and Earlier
+
+| Year | Venue | Paper | Code |
+| :---: | :---: | :--- | :---: |
+
+---
+
+### Multimodal Humor Detection (MHD)
+
+**Quick Navigation:**
+
+[2027](#mhd-2027) |
+[2026](#mhd-2026) |
+[2025](#mhd-2025) |
+[2024](#mhd-2024) |
+[2023](#mhd-2023) |
+[2022](#mhd-2022) |
+[2021](#mhd-2021) |
+[≤2020](#mhd-earlier)
+
+<a id="mhd-2027"></a>
+
+#### 2027
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="mhd-2026"></a>
+
+#### 2026
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="mhd-2025"></a>
+
+#### 2025
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="mhd-2024"></a>
+
+#### 2024
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="mhd-2023"></a>
+
+#### 2023
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="mhd-2022"></a>
+
+#### 2022
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="mhd-2021"></a>
+
+#### 2021
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="mhd-earlier"></a>
+
+#### 2020 and Earlier
+
+| Year | Venue | Paper | Code |
+| :---: | :---: | :--- | :---: |
+
+---
+
+### Multimodal Sarcasm Detection (MSD)
+
+**Quick Navigation:**
+
+[2027](#msd-2027) |
+[2026](#msd-2026) |
+[2025](#msd-2025) |
+[2024](#msd-2024) |
+[2023](#msd-2023) |
+[2022](#msd-2022) |
+[2021](#msd-2021) |
+[≤2020](#msd-earlier)
+
+<a id="msd-2027"></a>
+
+#### 2027
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="msd-2026"></a>
+
+#### 2026
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="msd-2025"></a>
+
+#### 2025
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="msd-2024"></a>
+
+#### 2024
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="msd-2023"></a>
+
+#### 2023
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="msd-2022"></a>
+
+#### 2022
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="msd-2021"></a>
+
+#### 2021
+
+| Venue | Paper | Code |
+| :---: | :--- | :---: |
+
+<a id="msd-earlier"></a>
+
+#### 2020 and Earlier
+
+| Year | Venue | Paper | Code |
+| :---: | :---: | :--- | :---: |
 
 ## 📊 Datasets & Benchmarks
 
@@ -218,7 +463,7 @@ If you would like to recommend a paper, dataset, or other relevant resource, ple
 Please follow the format below when adding a new paper:
 
 ```markdown
-| VENUE | [Paper Title](PAPER_URL) | TASK | [Code](CODE_URL) |
+| VENUE | [Paper Title](PAPER_URL) | [Code](CODE_URL) |
 ```
 
 Please use the official publication link whenever possible and avoid duplicate entries.
