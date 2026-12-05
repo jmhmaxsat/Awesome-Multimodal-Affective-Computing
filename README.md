@@ -89,7 +89,8 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 | Venue | Model | Paper | Code |
 | :---: | :---: | :--- | :---: |
-| CVPR 2026 | CaReFlow | CaReFlow: Cyclic Adaptive Rectified Flow for Multimodal Fusion | [GitHub](https://github.com/TmacMai/CaReFlow) |
+| CVPR 2026 | CaReFlow | [CaReFlow: Cyclic Adaptive Rectified Flow for Multimodal Fusion](https://openaccess.thecvf.com/content/CVPR2026/html/Mai_CaReFlow_Cyclic_Adaptive_Rectified_Flow_for_Multimodal_Fusion_CVPR_2026_paper.html) | [GitHub](https://github.com/TmacMai/CaReFlow) |
+
 
 <a id="msa-2025"></a>
 
