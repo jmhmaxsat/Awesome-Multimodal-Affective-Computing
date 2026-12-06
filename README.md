@@ -79,14 +79,14 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 #### 2027
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
 
 <a id="mac-2026"></a>
 
 #### 2026
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
 | CVPR 2026 | CaReFlow | [CaReFlow: Cyclic Adaptive Rectified Flow for Multimodal Fusion](https://openaccess.thecvf.com/content/CVPR2026/html/Mai_CaReFlow_Cyclic_Adaptive_Rectified_Flow_for_Multimodal_Fusion_CVPR_2026_paper.html) | [GitHub](https://github.com/TmacMai/CaReFlow) |
 | CVPR 2026 | CACR | [Conflict-Aware Adaptive Cross-Reconstruction for Multimodal Sentiment Analysis](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Conflict-Aware_Adaptive_Cross-Reconstruction_for_Multimodal_Sentiment_Analysis_CVPR_2026_paper.html) | [GitHub](https://github.com/Yu0224-csj/Conflict-Aware-Adaptive-Cross-Reconstruction-for-Multimodal-Sentiment-Analysis) |
@@ -96,7 +96,7 @@ Papers are organized by research topic and publication year, with a focus on lea
 | CVPR 2026 | CICA | [CICA: Coupling Confidence-Aware Pretraining with Confidence-Informed Attention for Robust Multimodal Sentiment Analysis](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_CICA_Coupling_Confidence-Aware_Pretraining_with_Confidence-Informed_Attention_for_Robust_Multimodal_CVPR_2026_paper.html) | |
 | CVPR 2026 | EBMC | [Enhance-then-Balance Modality Collaboration for Robust Multimodal Sentiment Analysis](https://openaccess.thecvf.com/content/CVPR2026/html/He_Enhance-then-Balance_Modality_Collaboration_for_Robust_Multimodal_Sentiment_Analysis_CVPR_2026_paper.html) | [GitHub](https://github.com/kangverse/EBMC) |
 | CVPR 2026 | CLCR | [CLCR: Cross-Level Semantic Collaborative Representation for Multimodal Learning](https://openaccess.thecvf.com/content/CVPR2026/html/Meng_CLCR_Cross-Level_Semantic_Collaborative_Representation_for_Multimodal_Learning_CVPR_2026_paper.html) | |
-| CVPR 2026 Highlight | ConFu | [The More, the Merrier: Contrastive Fusion for Higher-Order Multimodal Alignment](https://openaccess.thecvf.com/content/CVPR2026/html/Koutoupis_THE_MORE_THE_MERRIER_CONTRASTIVE_FUSION_FOR_HIGHER-ORDER_MULTIMODAL_ALIGNMENT_CVPR_2026_paper.html) | [GitHub](https://github.com/estafons/confu) |
+| CVPR&nbsp;2026&nbsp;Highlight | ConFu | [The More, the Merrier: Contrastive Fusion for Higher-Order Multimodal Alignment](https://openaccess.thecvf.com/content/CVPR2026/html/Koutoupis_THE_MORE_THE_MERRIER_CONTRASTIVE_FUSION_FOR_HIGHER-ORDER_MULTIMODAL_ALIGNMENT_CVPR_2026_paper.html) | [GitHub](https://github.com/estafons/confu) |
 | CVPR 2026 | DMIL | [Information-Theoretic Decomposition for Multimodal Interaction Learning](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Information-Theoretic_Decomposition_for_Multimodal_Interaction_Learning_CVPR_2026_paper.html) | [GitHub](https://github.com/GeWu-Lab/DMIL) |
 | CVPR 2026 | CoRiM | [CoRiM: Conflict-driven Risk Minimization for Dynamic Multimodal Fusion](https://openaccess.thecvf.com/content/CVPR2026/html/Zou_CoRiM_Conflict-driven_Risk_Minimization_for_Dynamic_Multimodal_Fusion_CVPR_2026_paper.html) | |
 | CVPR 2026 | FSENet | [Face-Guided Sentiment Boundary Enhancement for Weakly-Supervised Temporal Sentiment Localization](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Face-Guided_Sentiment_Boundary_Enhancement_for_Weakly-Supervised_Temporal_Sentiment_Localization_CVPR_2026_paper.html) | [GitHub](https://github.com/CeilingHan/FSENet) |
@@ -107,30 +107,30 @@ Papers are organized by research topic and publication year, with a focus on lea
 | CVPR 2026 | EmoDiffTalk | [EmoDiffTalk: Emotion-aware Diffusion for Editable 3D Gaussian Talking Head](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_EmoDiffTalk_Emotion-aware_Diffusion_for_Editable_3D_Gaussian_Talking_Head_CVPR_2026_paper.html) | |
 | CVPR 2026 | EmoStyle | [EmoStyle: Emotion-Driven Image Stylization](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_EmoStyle_Emotion-Driven_Image_Stylization_CVPR_2026_paper.html) | [GitHub](https://github.com/JingyuanYY/EmoStyle) |
 | CVPR 2026 | PolySLGen | [PolySLGen: Online Multimodal Speaking-Listening Reaction Generation in Polyadic Interaction](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_PolySLGen_Online_Multimodal_Speaking-Listening_Reaction_Generation_in_Polyadic_Interaction_CVPR_2026_paper.html) | [GitHub](https://github.com/zylinzy/PolySLGen) |
-| CVPR 2026 Findings | DSUM | [Decoupled Sub-Feature Uncertainty Modeling for Robust Multimodal Representation Learning](https://openaccess.thecvf.com/content/CVPR2026F/html/Zhu_Decoupled_Sub-Feature_Uncertainty_Modeling_for_Robust_Multimodal_Representation_Learning_CVPRF_2026_paper.html) | |
-| CVPR 2026 Findings | MReactor | [MReactor: Offline Multiple Appropriate Facial Reaction Generation with Hierarchical Cognitive Disentanglement](https://openaccess.thecvf.com/content/CVPR2026F/html/Luo_MReactor_Offline_Multiple_Appropriate_Facial_Reaction_Generation_with_Hierarchical_Cognitive_CVPRF_2026_paper.html) | |
-| CVPR 2026 Findings | UDML | [Unbiased Dynamic Multimodal Fusion](https://openaccess.thecvf.com/content/CVPR2026F/html/Wei_Unbiased_Dynamic_Multimodal_Fusion_CVPRF_2026_paper.html) | [GitHub](https://github.com/shicaiwei123/UDML) |
-| CVPR 2026 Findings | LUMINA | [LUMINA: Learning and Understanding of Multimodal Information for Narrative and Affect-Based Virality Prediction](https://openaccess.thecvf.com/content/CVPR2026F/papers/Lin_LUMINA_Learning_and_Understanding_of_Multimodal_Information_for_Narrative_and_CVPRF_2026_paper.pdf) | |
+| CVPR&nbsp;2026&nbsp;Findings | DSUM | [Decoupled Sub-Feature Uncertainty Modeling for Robust Multimodal Representation Learning](https://openaccess.thecvf.com/content/CVPR2026F/html/Zhu_Decoupled_Sub-Feature_Uncertainty_Modeling_for_Robust_Multimodal_Representation_Learning_CVPRF_2026_paper.html) | |
+| CVPR&nbsp;2026&nbsp;Findings | MReactor | [MReactor: Offline Multiple Appropriate Facial Reaction Generation with Hierarchical Cognitive Disentanglement](https://openaccess.thecvf.com/content/CVPR2026F/html/Luo_MReactor_Offline_Multiple_Appropriate_Facial_Reaction_Generation_with_Hierarchical_Cognitive_CVPRF_2026_paper.html) | |
+| CVPR&nbsp;2026&nbsp;Findings | UDML | [Unbiased Dynamic Multimodal Fusion](https://openaccess.thecvf.com/content/CVPR2026F/html/Wei_Unbiased_Dynamic_Multimodal_Fusion_CVPRF_2026_paper.html) | [GitHub](https://github.com/shicaiwei123/UDML) |
+| CVPR&nbsp;2026&nbsp;Findings | LUMINA | [LUMINA: Learning and Understanding of Multimodal Information for Narrative and Affect-Based Virality Prediction](https://openaccess.thecvf.com/content/CVPR2026F/papers/Lin_LUMINA_Learning_and_Understanding_of_Multimodal_Information_for_Narrative_and_CVPRF_2026_paper.pdf) | |
 
 <a id="mac-2025"></a>
 
 #### 2025
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
 
 <a id="mac-2024"></a>
 
 #### 2024
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
 
 <a id="mac-earlier"></a>
 
 #### 2023 and Earlier
 
-| Year | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| Year | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: | :---: |
 
 ---
@@ -156,14 +156,14 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 #### 2027
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
 
 <a id="missing-2026"></a>
 
 #### 2026
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
 | CVPR 2026 | CICA | [CICA: Coupling Confidence-Aware Pretraining with Confidence-Informed Attention for Robust Multimodal Sentiment Analysis](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_CICA_Coupling_Confidence-Aware_Pretraining_with_Confidence-Informed_Attention_for_Robust_Multimodal_CVPR_2026_paper.html) | |
 | CVPR 2026 | EBMC | [Enhance-then-Balance Modality Collaboration for Robust Multimodal Sentiment Analysis](https://openaccess.thecvf.com/content/CVPR2026/html/He_Enhance-then-Balance_Modality_Collaboration_for_Robust_Multimodal_Sentiment_Analysis_CVPR_2026_paper.html) | [GitHub](https://github.com/kangverse/EBMC) |
@@ -171,20 +171,20 @@ Papers are organized by research topic and publication year, with a focus on lea
 | CVPR 2026 | CLCR | [CLCR: Cross-Level Semantic Collaborative Representation for Multimodal Learning](https://openaccess.thecvf.com/content/CVPR2026/html/Meng_CLCR_Cross-Level_Semantic_Collaborative_Representation_for_Multimodal_Learning_CVPR_2026_paper.html) | |
 | CVPR 2026 | BALM | [BALM: A Model-Agnostic Framework for Balanced Multimodal Learning under Imbalanced Missing Rates](https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_BALM_A_Model-Agnostic_Framework_for_Balanced_Multimodal_Learning_under_Imbalanced_CVPR_2026_paper.html) | [GitHub](https://github.com/np4s/BALM_CVPR2026) |
 | CVPR 2026 | HyperEF | [Beyond Missing Modalities: Hypergraph Conditioned Diffusion for Uncertainty-Aware Multimodal Emotion Recognition](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_Beyond_Missing_Modalities_Hypergraph_Conditioned_Diffusion_for_Uncertainty-Aware_Multimodal_Emotion_CVPR_2026_paper.html) | |
-| CVPR 2026 Findings | DSUM | [Decoupled Sub-Feature Uncertainty Modeling for Robust Multimodal Representation Learning](https://openaccess.thecvf.com/content/CVPR2026F/html/Zhu_Decoupled_Sub-Feature_Uncertainty_Modeling_for_Robust_Multimodal_Representation_Learning_CVPRF_2026_paper.html) | |
+| CVPR&nbsp;2026&nbsp;Findings | DSUM | [Decoupled Sub-Feature Uncertainty Modeling for Robust Multimodal Representation Learning](https://openaccess.thecvf.com/content/CVPR2026F/html/Zhu_Decoupled_Sub-Feature_Uncertainty_Modeling_for_Robust_Multimodal_Representation_Learning_CVPRF_2026_paper.html) | |
 
 <a id="missing-2025"></a>
 
 #### 2025
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
 
 <a id="missing-2024"></a>
 
 #### 2024
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
 | ACM&nbsp;MM&nbsp;24 | MoMKE | [Leveraging Knowledge of Modality Experts for Incomplete Multimodal Learning](https://dl.acm.org/doi/abs/10.1145/3664647.3681683) | [GitHub](https://github.com/wxxv/MoMKE) |
 
@@ -192,7 +192,7 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 #### 2023 and Earlier
 
-| Year | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| Year | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: | :---: |
 
 ---
@@ -217,39 +217,39 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 #### 2027
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
 
 <a id="noisy-2026"></a>
 
 #### 2026
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
 | CVPR 2026 | CICA | [CICA: Coupling Confidence-Aware Pretraining with Confidence-Informed Attention for Robust Multimodal Sentiment Analysis](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_CICA_Coupling_Confidence-Aware_Pretraining_with_Confidence-Informed_Attention_for_Robust_Multimodal_CVPR_2026_paper.html) | |
 | CVPR 2026 | CoRiM | [CoRiM: Conflict-driven Risk Minimization for Dynamic Multimodal Fusion](https://openaccess.thecvf.com/content/CVPR2026/html/Zou_CoRiM_Conflict-driven_Risk_Minimization_for_Dynamic_Multimodal_Fusion_CVPR_2026_paper.html) | |
 | CVPR 2026 | CPSC | [Multimodal Learning on Low-Quality Data with Conformal Predictive Self-Calibration](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Multimodal_Learning_on_Low-Quality_Data_with_Conformal_Predictive_Self-Calibration_CVPR_2026_paper.html) | [GitHub](https://github.com/XunCHN/CPSC) |
-| CVPR 2026 Findings | UDML | [Unbiased Dynamic Multimodal Fusion](https://openaccess.thecvf.com/content/CVPR2026F/html/Wei_Unbiased_Dynamic_Multimodal_Fusion_CVPRF_2026_paper.html) | [GitHub](https://github.com/shicaiwei123/UDML) |
+| CVPR&nbsp;2026&nbsp;Findings | UDML | [Unbiased Dynamic Multimodal Fusion](https://openaccess.thecvf.com/content/CVPR2026F/html/Wei_Unbiased_Dynamic_Multimodal_Fusion_CVPRF_2026_paper.html) | [GitHub](https://github.com/shicaiwei123/UDML) |
 
 <a id="noisy-2025"></a>
 
 #### 2025
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
 
 <a id="noisy-2024"></a>
 
 #### 2024
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
 
 <a id="noisy-earlier"></a>
 
 #### 2023 and Earlier
 
-| Year | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| Year | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: | :---: |
 
 ---
@@ -272,36 +272,36 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 #### 2027
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
 
 <a id="mac-llms-2026"></a>
 
 #### 2026
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
-| CVPR 2026 Highlight | PaP | [Prototype-as-Prompt: Multimodal Sentiment Prototypes Endowing Large Language Models the Capability to Perform Multimodal Sentiment Analysis](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Prototype-as-Prompt_Multimodal_Sentiment_Prototypes_Endowing_Large_Language_Models_the_Capability_CVPR_2026_paper.html) | |
+| CVPR&nbsp;2026&nbsp;Highlight | PaP | [Prototype-as-Prompt: Multimodal Sentiment Prototypes Endowing Large Language Models the Capability to Perform Multimodal Sentiment Analysis](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Prototype-as-Prompt_Multimodal_Sentiment_Prototypes_Endowing_Large_Language_Models_the_Capability_CVPR_2026_paper.html) | |
 | CVPR 2026 | TDMM-LM | [Bridging Facial Understanding and Animation via Language Models](https://openaccess.thecvf.com/content/CVPR2026/html/Song_Bridging_Facial_Understanding_and_Animation_via_Language_Models_CVPR_2026_paper.html) | |
 <a id="mac-llms-2025"></a>
 
 #### 2025
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
 
 <a id="mac-llms-2024"></a>
 
 #### 2024
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
 
 <a id="mac-llms-earlier"></a>
 
 #### 2023 and Earlier
 
-| Year | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| Year | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: | :---: |
 
 ---
@@ -324,18 +324,18 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 #### 2027
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
 
 <a id="mac-mllms-2026"></a>
 
 #### 2026
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
 | CVPR 2026 | Nano-EmoX | [Nano-EmoX: Unifying Multimodal Emotional Intelligence from Perception to Empathy](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Nano-EmoX_Unifying_Multimodal_Emotional_Intelligence_from_Perception_to_Empathy_CVPR_2026_paper.html) | [GitHub](https://github.com/waHAHJIAHAO/Nano-EmoX) |
 | CVPR 2026 | EmoThinker | [EmoThinker: Advancing Visual-Acoustic Emotion Analysis via Structural Token Selection and Chain-of-Thought Reasoning](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_EmoThinker_Advancing_Visual-Acoustic_Emotion_Analysis_via_Structural_Token_Selection_and_CVPR_2026_paper.html) | |
-| CVPR 2026 Highlight | EMO-R3 | [EMO-R3: Reflective Reinforcement Learning for Emotional Reasoning in Multimodal Large Language Models](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_EMO-R3_Reflective_Reinforcement_Learning_for_Emotional_Reasoning_in_Multimodal_Large_CVPR_2026_paper.html) | [GitHub](https://github.com/SeerRay-Lab/emo-r3) |
+| CVPR&nbsp;2026&nbsp;Highlight | EMO-R3 | [EMO-R3: Reflective Reinforcement Learning for Emotional Reasoning in Multimodal Large Language Models](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_EMO-R3_Reflective_Reinforcement_Learning_for_Emotional_Reasoning_in_Multimodal_Large_CVPR_2026_paper.html) | [GitHub](https://github.com/SeerRay-Lab/emo-r3) |
 | CVPR 2026 | OSMO | [OSMO: Open-vocabulary Self-eMOtion Tracking](https://openaccess.thecvf.com/content/CVPR2026/html/Abdelfattah_OSMO_Open-vocabulary_Self-eMOtion_Tracking_CVPR_2026_paper.html) | |
 | CVPR 2026 | HumanVBench | [HumanVBench: Probing Human-Centric Video Understanding in MLLMs with Automatically Synthesized Benchmarks](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_HumanVBench_Probing_Human-Centric_Video_Understanding_in_MLLMs_with_Automatically_Synthesized_CVPR_2026_paper.html) | [GitHub](https://github.com/datajuicer/data-juicer/tree/HumanVBench) |
 | CVPR 2026 | MA-Bench | [MA-Bench: Towards Fine-grained Micro-Action Understanding](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MA-Bench_Towards_Fine-grained_Micro-Action_Understanding_CVPR_2026_paper.html) | [GitHub](https://github.com/MA-Bench/MA-Bench) |
@@ -345,22 +345,27 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 #### 2025
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
 
 <a id="mac-mllms-2024"></a>
 
 #### 2024
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
 
 <a id="mac-mllms-earlier"></a>
 
 #### 2023 and Earlier
 
-| Year | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
+| Year | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper | Code |
 | :---: | :---: | :---: | :---: | :---: |
+
+
+
+
+
 
 ## 📊 Datasets & Benchmarks
 
@@ -385,6 +390,10 @@ Papers are organized by research topic and publication year, with a focus on lea
 | Dataset | Year | Task | Paper | Data |
 | :--- | :---: | :--- | :---: | :---: |
 
+
+
+
+
 ## 📚 Surveys
 
 | Year | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Model | Paper |
@@ -398,19 +407,9 @@ Papers are organized by research topic and publication year, with a focus on lea
 - [Awesome-Multimodal-Large-Language-Models](https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models)
 - [Awesome-Emotion LLM and MLLM](https://github.com/nku-zhichengzhang/Awesome-emotion_llm_and_mllm)
 
-## 🤝 Contributing
 
-Contributions are always welcome!
 
-If you would like to recommend a paper, dataset, or other relevant resource, please feel free to open an issue or submit a pull request.
 
-Please follow the format below when adding a new paper:
-
-```markdown
-| VENUE | MODEL | [Paper Title](PAPER_URL) | [Code](CODE_URL) |
-```
-
-Please use the official publication link whenever possible and avoid duplicate entries.
 
 ## ⭐ Star History
 
