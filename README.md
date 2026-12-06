@@ -27,11 +27,11 @@
 
 The research topics include:
 
-- **Multimodal Sentiment Analysis (MSA)**
-- **Multimodal Sentiment Analysis with Missing Modalities**
-- **Multimodal Sentiment Analysis with Noisy Modalities**
-- **Multimodal Humor Detection (MHD)**
-- **Multimodal Sarcasm Detection (MSD)**
+- **Multimodal Affective Computing (MAC)**
+- **MAC with Missing Modalities**
+- **MAC with Noisy Modalities**
+- **MAC with LLMs**
+- **MAC with MLLMs**
 
 If you find this repository helpful, please consider giving it a ⭐!
 
@@ -42,11 +42,11 @@ If you find this repository helpful, please consider giving it a ⭐!
 ## 📑 Table of Contents
 
 - [Papers](#-papers)
-  - [Multimodal Sentiment Analysis](#multimodal-sentiment-analysis-msa)
-  - [Multimodal Sentiment Analysis with Missing Modalities](#multimodal-sentiment-analysis-with-missing-modalities)
-  - [Multimodal Sentiment Analysis with Noisy Modalities](#multimodal-sentiment-analysis-with-noisy-modalities)
-  - [Multimodal Humor Detection](#multimodal-humor-detection-mhd)
-  - [Multimodal Sarcasm Detection](#multimodal-sarcasm-detection-msd)
+  - [Multimodal Affective Computing](#multimodal-affective-computing-mac)
+  - [MAC with Missing Modalities](#mac-with-missing-modalities)
+  - [MAC with Noisy Modalities](#mac-with-noisy-modalities)
+  - [MAC with LLMs](#mac-with-llms)
+  - [MAC with MLLMs](#mac-with-mllms)
 - [Datasets & Benchmarks](#-datasets--benchmarks)
 - [Surveys](#-surveys)
 - [Related Resources](#-related-resources)
@@ -59,31 +59,30 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 **Abbreviations:**
 
-- MSA: Multimodal Sentiment Analysis
-- MSA-Missing: Multimodal Sentiment Analysis with Missing Modalities
-- MSA-Noisy: Multimodal Sentiment Analysis with Noisy Modalities
-- MHD: Multimodal Humor Detection
-- MSD: Multimodal Sarcasm Detection
+- MAC: Multimodal Affective Computing
+- MAC-Missing: MAC with Missing Modalities
+- MAC-Noisy: MAC with Noisy Modalities
+- MAC-LLMs: MAC with LLMs
+- MAC-MLLMs: MAC with MLLMs
 
-### Multimodal Sentiment Analysis (MSA)
 
-[2027](#msa-2027) |
-[2026](#msa-2026) |
-[2025](#msa-2025) |
-[2024](#msa-2024) |
-[2023](#msa-2023) |
-[2022](#msa-2022) |
-[2021](#msa-2021) |
-[≤2020](#msa-earlier)
 
-<a id="msa-2027"></a>
+### Multimodal Affective Computing (MAC)
+
+[2027](#mac-2027) |
+[2026](#mac-2026) |
+[2025](#mac-2025) |
+[2024](#mac-2024) |
+[≤2023](#mac-earlier)
+
+<a id="mac-2027"></a>
 
 #### 2027
 
 | Venue | Model | Paper | Code |
 | :---: | :---: | :--- | :---: |
 
-<a id="msa-2026"></a>
+<a id="mac-2026"></a>
 
 #### 2026
 
@@ -92,61 +91,45 @@ Papers are organized by research topic and publication year, with a focus on lea
 | CVPR 2026 | CaReFlow | [CaReFlow: Cyclic Adaptive Rectified Flow for Multimodal Fusion](https://openaccess.thecvf.com/content/CVPR2026/html/Mai_CaReFlow_Cyclic_Adaptive_Rectified_Flow_for_Multimodal_Fusion_CVPR_2026_paper.html) | [GitHub](https://github.com/TmacMai/CaReFlow) |
 
 
-<a id="msa-2025"></a>
+<a id="mac-2025"></a>
 
 #### 2025
 
 | Venue | Model | Paper | Code |
 | :---: | :---: | :--- | :---: |
 
-<a id="msa-2024"></a>
+<a id="mac-2024"></a>
 
 #### 2024
 
 | Venue | Model | Paper | Code |
 | :---: | :---: | :--- | :---: |
 
-<a id="msa-2023"></a>
+<a id="mac-earlier"></a>
 
-#### 2023
-
-| Venue | Model | Paper | Code |
-| :---: | :---: | :--- | :---: |
-
-<a id="msa-2022"></a>
-
-#### 2022
-
-| Venue | Model | Paper | Code |
-| :---: | :---: | :--- | :---: |
-
-<a id="msa-2021"></a>
-
-#### 2021
-
-| Venue | Model | Paper | Code |
-| :---: | :---: | :--- | :---: |
-
-<a id="msa-earlier"></a>
-
-#### 2020 and Earlier
+#### 2023 and Earlier
 
 | Year | Venue | Model | Paper | Code |
 | :---: | :---: | :---: | :--- | :---: |
 
 ---
 
-### Multimodal Sentiment Analysis with Missing Modalities
+
+
+
+
+
+
+
+
+### MAC with Missing Modalities
 
 
 [2027](#missing-2027) |
 [2026](#missing-2026) |
 [2025](#missing-2025) |
 [2024](#missing-2024) |
-[2023](#missing-2023) |
-[2022](#missing-2022) |
-[2021](#missing-2021) |
-[≤2020](#missing-earlier)
+[≤2023](#missing-earlier)
 
 <a id="missing-2027"></a>
 
@@ -175,47 +158,32 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 | Venue | Model | Paper | Code |
 | :---: | :---: | :--- | :---: |
-
-<a id="missing-2023"></a>
-
-#### 2023
-
-| Venue | Model | Paper | Code |
-| :---: | :---: | :--- | :---: |
-
-<a id="missing-2022"></a>
-
-#### 2022
-
-| Venue | Model | Paper | Code |
-| :---: | :---: | :--- | :---: |
-
-<a id="missing-2021"></a>
-
-#### 2021
-
-| Venue | Model | Paper | Code |
-| :---: | :---: | :--- | :---: |
+| ACM MM 24 | MoMKE | [Leveraging Knowledge of Modality Experts for Incomplete Multimodal Learning](https://dl.acm.org/doi/abs/10.1145/3664647.3681683) | [GitHub](https://github.com/wxxv/MoMKE) |
 
 <a id="missing-earlier"></a>
 
-#### 2020 and Earlier
+#### 2023 and Earlier
 
 | Year | Venue | Model | Paper | Code |
 | :---: | :---: | :---: | :--- | :---: |
 
 ---
 
-### Multimodal Sentiment Analysis with Noisy Modalities
+
+
+
+
+
+
+
+
+### MAC with Noisy Modalities
 
 [2027](#noisy-2027) |
 [2026](#noisy-2026) |
 [2025](#noisy-2025) |
 [2024](#noisy-2024) |
-[2023](#noisy-2023) |
-[2022](#noisy-2022) |
-[2021](#noisy-2021) |
-[≤2020](#noisy-earlier)
+[≤2023](#noisy-earlier)
 
 <a id="noisy-2027"></a>
 
@@ -245,176 +213,118 @@ Papers are organized by research topic and publication year, with a focus on lea
 | Venue | Model | Paper | Code |
 | :---: | :---: | :--- | :---: |
 
-<a id="noisy-2023"></a>
-
-#### 2023
-
-| Venue | Model | Paper | Code |
-| :---: | :---: | :--- | :---: |
-
-<a id="noisy-2022"></a>
-
-#### 2022
-
-| Venue | Model | Paper | Code |
-| :---: | :---: | :--- | :---: |
-
-<a id="noisy-2021"></a>
-
-#### 2021
-
-| Venue | Model | Paper | Code |
-| :---: | :---: | :--- | :---: |
-
 <a id="noisy-earlier"></a>
 
-#### 2020 and Earlier
+#### 2023 and Earlier
 
 | Year | Venue | Model | Paper | Code |
 | :---: | :---: | :---: | :--- | :---: |
 
 ---
 
-### Multimodal Humor Detection (MHD)
 
 
-[2027](#mhd-2027) |
-[2026](#mhd-2026) |
-[2025](#mhd-2025) |
-[2024](#mhd-2024) |
-[2023](#mhd-2023) |
-[2022](#mhd-2022) |
-[2021](#mhd-2021) |
-[≤2020](#mhd-earlier)
 
-<a id="mhd-2027"></a>
+
+
+### MAC with LLMs
+
+
+[2027](#mac-llms-2027) |
+[2026](#mac-llms-2026) |
+[2025](#mac-llms-2025) |
+[2024](#mac-llms-2024) |
+[≤2023](#mac-llms-earlier)
+
+<a id="mac-llms-2027"></a>
 
 #### 2027
 
 | Venue | Model | Paper | Code |
 | :---: | :---: | :--- | :---: |
 
-<a id="mhd-2026"></a>
+<a id="mac-llms-2026"></a>
 
 #### 2026
 
 | Venue | Model | Paper | Code |
 | :---: | :---: | :--- | :---: |
 
-<a id="mhd-2025"></a>
+<a id="mac-llms-2025"></a>
 
 #### 2025
 
 | Venue | Model | Paper | Code |
 | :---: | :---: | :--- | :---: |
 
-<a id="mhd-2024"></a>
+<a id="mac-llms-2024"></a>
 
 #### 2024
 
 | Venue | Model | Paper | Code |
 | :---: | :---: | :--- | :---: |
 
-<a id="mhd-2023"></a>
+<a id="mac-llms-earlier"></a>
 
-#### 2023
-
-| Venue | Model | Paper | Code |
-| :---: | :---: | :--- | :---: |
-
-<a id="mhd-2022"></a>
-
-#### 2022
-
-| Venue | Model | Paper | Code |
-| :---: | :---: | :--- | :---: |
-
-<a id="mhd-2021"></a>
-
-#### 2021
-
-| Venue | Model | Paper | Code |
-| :---: | :---: | :--- | :---: |
-
-<a id="mhd-earlier"></a>
-
-#### 2020 and Earlier
+#### 2023 and Earlier
 
 | Year | Venue | Model | Paper | Code |
 | :---: | :---: | :---: | :--- | :---: |
 
 ---
 
-### Multimodal Sarcasm Detection (MSD)
 
-[2027](#msd-2027) |
-[2026](#msd-2026) |
-[2025](#msd-2025) |
-[2024](#msd-2024) |
-[2023](#msd-2023) |
-[2022](#msd-2022) |
-[2021](#msd-2021) |
-[≤2020](#msd-earlier)
 
-<a id="msd-2027"></a>
+
+
+
+
+### MAC with MLLMs
+
+[2027](#mac-mllms-2027) |
+[2026](#mac-mllms-2026) |
+[2025](#mac-mllms-2025) |
+[2024](#mac-mllms-2024) |
+[≤2023](#mac-mllms-earlier)
+
+<a id="mac-mllms-2027"></a>
 
 #### 2027
 
 | Venue | Model | Paper | Code |
 | :---: | :---: | :--- | :---: |
 
-<a id="msd-2026"></a>
+<a id="mac-mllms-2026"></a>
 
 #### 2026
 
 | Venue | Model | Paper | Code |
 | :---: | :---: | :--- | :---: |
 
-<a id="msd-2025"></a>
+<a id="mac-mllms-2025"></a>
 
 #### 2025
 
 | Venue | Model | Paper | Code |
 | :---: | :---: | :--- | :---: |
 
-<a id="msd-2024"></a>
+<a id="mac-mllms-2024"></a>
 
 #### 2024
 
 | Venue | Model | Paper | Code |
 | :---: | :---: | :--- | :---: |
 
-<a id="msd-2023"></a>
+<a id="mac-mllms-earlier"></a>
 
-#### 2023
-
-| Venue | Model | Paper | Code |
-| :---: | :---: | :--- | :---: |
-
-<a id="msd-2022"></a>
-
-#### 2022
-
-| Venue | Model | Paper | Code |
-| :---: | :---: | :--- | :---: |
-
-<a id="msd-2021"></a>
-
-#### 2021
-
-| Venue | Model | Paper | Code |
-| :---: | :---: | :--- | :---: |
-
-<a id="msd-earlier"></a>
-
-#### 2020 and Earlier
+#### 2023 and Earlier
 
 | Year | Venue | Model | Paper | Code |
 | :---: | :---: | :---: | :--- | :---: |
 
 ## 📊 Datasets & Benchmarks
 
-### Multimodal Sentiment Analysis
+### Multimodal Affective Computing
 
 | Dataset | Year | Language | Modality | Paper | Data |
 | :--- | :---: | :---: | :---: | :---: | :---: |
