@@ -126,9 +126,9 @@ Papers are organized by research topic and publication year, with a focus on lea
 | CVPR&nbsp;2026&nbsp;Findings | UDML | [Unbiased Dynamic Multimodal Fusion](https://openaccess.thecvf.com/content/CVPR2026F/html/Wei_Unbiased_Dynamic_Multimodal_Fusion_CVPRF_2026_paper.html) | [GitHub](https://github.com/shicaiwei123/UDML) |
 | CVPR&nbsp;2026&nbsp;Findings | LUMINA | [LUMINA: Learning and Understanding of Multimodal Information for Narrative and Affect-Based Virality Prediction](https://openaccess.thecvf.com/content/CVPR2026F/papers/Lin_LUMINA_Learning_and_Understanding_of_Multimodal_Information_for_Narrative_and_CVPRF_2026_paper.pdf) | |
 | ┄┄┄ | ┄┄┄ | ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄ | ┄┄┄ |
+| ECCV&nbsp;2026&nbsp;Spotlight | Mind-to-Face | [Mind-to-Face: Neural-Driven Photorealistic Avatar Synthesis via EEG Decoding](https://eccv.ecva.net/virtual/2026/poster/4680) | [GitHub](https://github.com/tianwen-fu/Mind-to-Face) |
 | ECCV&nbsp;2026 | SpEmoC | [SpEmoC: A Balanced Speaker-Segment Multimodal Emotion Benchmark](https://eccv.ecva.net/virtual/2026/poster/4511) | |
 | ECCV&nbsp;2026 | CLIP-AUTT | [CLIP-AUTT: Test-Time Personalization with Action Unit Prompting for Fine-Grained Video Emotion Recognition](https://eccv.ecva.net/virtual/2026/poster/5438) | [GitHub](https://github.com/osamazeeshan/CLIP-AUTT) |
-| ECCV&nbsp;2026&nbsp;Spotlight | Mind-to-Face | [Mind-to-Face: Neural-Driven Photorealistic Avatar Synthesis via EEG Decoding](https://eccv.ecva.net/virtual/2026/poster/4680) | [GitHub](https://github.com/tianwen-fu/Mind-to-Face) |
 | ECCV&nbsp;2026 | VoluME | [Revisiting the Volumetric Data of 4DME: Compression, Extension and Benchmarking for Micro-Expression Analysis](https://eccv.ecva.net/virtual/2026/poster/5913) | [GitHub](https://github.com/1nO1SB/4DMEplus) |
 | ECCV&nbsp;2026 | MoMCE | [MoMCE: Mixture of Modality and Cue Experts for Multimodal Deception Detection](https://eccv.ecva.net/virtual/2026/poster/3964) | |
 | ECCV&nbsp;2026 | SemConFlow | [SemConFlow: Semantic Grounding of Holistic Co-Speech Gesture Generation with Contrastive Flow-Matching](https://eccv.ecva.net/virtual/2026/poster/3630) | |
@@ -394,7 +394,7 @@ Papers are organized by research topic and publication year, with a focus on lea
 | ICML&nbsp;2026 | AgentSteerTTS | [AgentSteerTTS: A Multi-Agent Closed-Loop Framework for Composite-Instruction Text-to-Speech](https://openreview.net/forum?id=hgKQemfVbS) | |
 | ICML&nbsp;2026 | CoCoEmo | [CoCoEmo: Composable and Controllable Human-Like Emotional TTS via Activation Steering](https://openreview.net/forum?id=wW2LIHSCfw) | [GitHub](https://github.com/wsssy/CoCoEmo) |
 | ICML&nbsp;2026 | SAE | [Sparse Autoencoders for Interpretable Emotion Control in Text-to-Speech](https://openreview.net/forum?id=Hbt2ryJgz2) | |
-
+| ┄┄┄ | ┄┄┄ | ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄ | ┄┄┄ |
 | CVPR&nbsp;2026&nbsp;Highlight | EMO-R3 | [EMO-R3: Reflective Reinforcement Learning for Emotional Reasoning in Multimodal Large Language Models](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_EMO-R3_Reflective_Reinforcement_Learning_for_Emotional_Reasoning_in_Multimodal_Large_CVPR_2026_paper.html) | [GitHub](https://github.com/SeerRay-Lab/emo-r3) |
 | CVPR&nbsp;2026 | Nano-EmoX | [Nano-EmoX: Unifying Multimodal Emotional Intelligence from Perception to Empathy](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Nano-EmoX_Unifying_Multimodal_Emotional_Intelligence_from_Perception_to_Empathy_CVPR_2026_paper.html) | [GitHub](https://github.com/waHAHJIAHAO/Nano-EmoX) |
 | CVPR&nbsp;2026 | EmoThinker | [EmoThinker: Advancing Visual-Acoustic Emotion Analysis via Structural Token Selection and Chain-of-Thought Reasoning](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_EmoThinker_Advancing_Visual-Acoustic_Emotion_Analysis_via_Structural_Token_Selection_and_CVPR_2026_paper.html) | |
@@ -402,7 +402,7 @@ Papers are organized by research topic and publication year, with a focus on lea
 | CVPR&nbsp;2026 | HumanVBench | [HumanVBench: Probing Human-Centric Video Understanding in MLLMs with Automatically Synthesized Benchmarks](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_HumanVBench_Probing_Human-Centric_Video_Understanding_in_MLLMs_with_Automatically_Synthesized_CVPR_2026_paper.html) | [GitHub](https://github.com/datajuicer/data-juicer/tree/HumanVBench) |
 | CVPR&nbsp;2026 | MA-Bench | [MA-Bench: Towards Fine-grained Micro-Action Understanding](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MA-Bench_Towards_Fine-grained_Micro-Action_Understanding_CVPR_2026_paper.html) | [GitHub](https://github.com/MA-Bench/MA-Bench) |
 | CVPR&nbsp;2026 | MIBURI | [MIBURI: Towards Expressive Interactive Gesture Synthesis](https://openaccess.thecvf.com/content/CVPR2026/html/Mughal_MIBURI_Towards_Expressive_Interactive_Gesture_Synthesis_CVPR_2026_paper.html) | [GitHub](https://github.com/m-hamza-mughal/miburi) |
-
+| ┄┄┄ | ┄┄┄ | ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄ | ┄┄┄ |
 | ECCV&nbsp;2026 | ReAR | [Rethinking Attention Reallocation for Multimodal Emotion Recognition](https://eccv.ecva.net/virtual/2026/poster/4402) | |
 | ECCV&nbsp;2026 | DAR | [Benchmarking Dynamic Affective Reasoning: A Viewer-Centric Video Emotion Dataset](https://eccv.ecva.net/virtual/2026/poster/4633) | [GitHub](https://github.com/Zhang-Zhiyan/DAR) |
 | ECCV&nbsp;2026 | | [Why Do Vision Language Models Struggle To Recognize Human Emotions?](https://eccv.ecva.net/virtual/2026/poster/5341) | |
