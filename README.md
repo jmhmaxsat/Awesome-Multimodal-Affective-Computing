@@ -88,7 +88,7 @@ Papers are organized by research topic and publication year, with a focus on lea
 
 | Venue | Model | Paper | Code |
 | :---: | :---: | :---: | :---: |
-| ICML&nbsp;2026&nbsp;Oral | MoNet | [Multimodal Nested Learning for Decoupled and Coordinated Optimization](https://openreview.net/forum?id=8XOncDWc5j) | [GitHub](https://github.com/Yangl1nFeng/MoNet) |
+| ICML&nbsp;2026&nbsp;Spotlight | MoNet | [Multimodal Nested Learning for Decoupled and Coordinated Optimization](https://openreview.net/forum?id=8XOncDWc5j) | [GitHub](https://github.com/Yangl1nFeng/MoNet) |
 | ICML&nbsp;2026 | ConsMSA | [ConsMSA: Semantic Distribution Consistency Learning for Multimodal Sentiment Analysis](https://openreview.net/forum?id=rWTqAgyZcd) | |
 | ICML&nbsp;2026 | GCL | [Group Cognition Learning: Making Everything Better Through Governed Two-Stage Agents Collaboration](https://openreview.net/forum?id=t9aUiZsQgg) | |
 | ICML&nbsp;2026 | SCFAE | [Multimodal Fusion via Self-Consistent Task-Gradient Fields](https://openreview.net/forum?id=KDJf0EyawI) | |
