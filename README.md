@@ -473,6 +473,7 @@ Papers are organized by research topic and publication year, with a focus on lea
 ## 🔗 Related Resources
 
 - [AWESOME-MSA](https://github.com/thuiar/AWESOME-MSA)
+- [Awesome-MLLM-MSA](https://github.com/MMAC-Framework/Awesome-MLLM-MSA) — protocol-audited papers, benchmarks, datasets, and evaluation guides for LLM/MLLM multimodal sentiment analysis.
 - [AWESOME-MER](https://github.com/EvelynFan/AWESOME-MER)
 - [Awesome-Multimodal-Papers](https://github.com/friedrichor/Awesome-Multimodal-Papers)
 - [Awesome-Multimodal-Large-Language-Models](https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models)
